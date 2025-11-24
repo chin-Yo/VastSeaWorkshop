@@ -1,0 +1,9 @@
+.idea/
+.vs/
+Binaries/
+Content/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vsconfig/
+*.sln
